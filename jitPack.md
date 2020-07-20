@@ -1,7 +1,7 @@
 
 # jitPack
 
-pahoライブラリを回収したものを、https://jitpack.io/#ogis-yamazak　で公開している。
+pahoライブラリを回収したものを、https://jitpack.io/#ogis-yamazak  で公開している。
 
 
 流れ
