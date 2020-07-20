@@ -1,2 +1,8 @@
 
-## 最新の取り込み
+## Fork/cloneしたリポジトリを本家リポジトリに追従する
+
+```
+git fetch upstream
+git checkout master
+git merge upstream/master
+```
